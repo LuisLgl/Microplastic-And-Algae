@@ -1,0 +1,37 @@
+=================================================================================
+            RELATÓRIO INDIVIDUAL DE TREINAMENTO - DenseNet169            
+=================================================================================
+Modelo: DenseNet169
+Dispositivo de Treinamento: cuda
+GPU utilizada: NVIDIA GeForce RTX 3050 Laptop GPU
+
+DETALHES DOS PARÂMETROS DA ARQUITETURA:
+  Parâmetros Totais:    12,491,140
+  Parâmetros Treináveis: 5,923,588
+  Parâmetros Congelados:  6,567,552
+
+TABELA DE COMPARAÇÃO DOS FOLDS:
+Fold   | Épocas | Train Loss | Train Acc | Val Loss | Val Acc | Fold F1  | Tempo (s)
+------------------------------------------------------------------------------
+Fold 1  | 17     | 0.0060     | 0.9978    | 0.0778   | 0.9693  | 0.9825   | 221.85   
+Fold 2  | 9      | 0.0118     | 0.9978    | 0.0680   | 0.9868  | 0.9825   | 108.05   
+Fold 3  | 19     | 0.0015     | 1.0000    | 0.0476   | 0.9956  | 0.9912   | 229.21   
+Fold 4  | 19     | 0.0095     | 0.9978    | 0.0245   | 0.9825  | 0.9868   | 232.84   
+Fold 5  | 8      | 0.0175     | 0.9945    | 0.0717   | 0.9737  | 0.9738   | 101.05   
+------------------------------------------------------------------------------
+
+DESEMPENHO GERAL COMPILADO (MÉDIA ± DESVIO PADRÃO DOS FOLDS):
+  Acurácia Média:  0.9833 ± 0.0058
+  Precisão Média:  0.9835 ± 0.0057
+  Recall Médio:     0.9833 ± 0.0058
+  F1-Score Médio:  0.9834 ± 0.0058
+  Kappa Médio:     0.9777 ± 0.0078
+  Tempo Total:     893.00 segundos
+
+MÉTRICAS FINAIS POR CLASSE (MÉDIA ± DESVIO PADRÃO DOS FOLDS):
+  Classe          | Precision         | Recall            | F1-Score         
+  ---------------------------------------------------------------------------
+  algae I         | 0.9902 ± 0.0130 | 0.9967 ± 0.0067 | 0.9934 ± 0.0081
+  filament        | 0.9900 ± 0.0133 | 0.9833 ± 0.0149 | 0.9866 ± 0.0125
+  fragment        | 0.9671 ± 0.0175 | 0.9733 ± 0.0082 | 0.9702 ± 0.0122
+  pellet          | 0.9875 ± 0.0167 | 0.9792 ± 0.0186 | 0.9832 ± 0.0156

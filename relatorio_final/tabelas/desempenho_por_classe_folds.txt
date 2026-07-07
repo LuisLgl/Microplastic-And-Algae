@@ -1,0 +1,81 @@
+          Modelo  Fold   Classe  Precision   Recall  F1-Score
+     DenseNet121     1  algae I   0.983051 0.966667  0.974790
+     DenseNet121     1 filament   0.967213 0.983333  0.975207
+     DenseNet121     1 fragment   0.983051 0.966667  0.974790
+     DenseNet121     1   pellet   0.979592 1.000000  0.989691
+     DenseNet121     2  algae I   1.000000 1.000000  1.000000
+     DenseNet121     2 filament   1.000000 0.983333  0.991597
+     DenseNet121     2 fragment   0.951613 0.983333  0.967213
+     DenseNet121     2   pellet   0.978723 0.958333  0.968421
+     DenseNet121     3  algae I   1.000000 1.000000  1.000000
+     DenseNet121     3 filament   0.967742 1.000000  0.983607
+     DenseNet121     3 fragment   1.000000 0.950000  0.974359
+     DenseNet121     3   pellet   0.979592 1.000000  0.989691
+     DenseNet121     4  algae I   1.000000 0.983333  0.991597
+     DenseNet121     4 filament   0.983607 1.000000  0.991736
+     DenseNet121     4 fragment   1.000000 1.000000  1.000000
+     DenseNet121     4   pellet   1.000000 1.000000  1.000000
+     DenseNet121     5  algae I   0.952381 1.000000  0.975610
+     DenseNet121     5 filament   0.936508 0.983333  0.959350
+     DenseNet121     5 fragment   0.963636 0.883333  0.921739
+     DenseNet121     5   pellet   1.000000 0.979167  0.989474
+     DenseNet169     1  algae I   0.983333 0.983333  0.983333
+     DenseNet169     1 filament   1.000000 1.000000  1.000000
+     DenseNet169     1 fragment   0.966667 0.966667  0.966667
+     DenseNet169     1   pellet   0.979167 0.979167  0.979167
+     DenseNet169     2  algae I   1.000000 1.000000  1.000000
+     DenseNet169     2 filament   1.000000 1.000000  1.000000
+     DenseNet169     2 fragment   0.966667 0.966667  0.966667
+     DenseNet169     2   pellet   0.958333 0.958333  0.958333
+     DenseNet169     3  algae I   1.000000 1.000000  1.000000
+     DenseNet169     3 filament   0.983333 0.983333  0.983333
+     DenseNet169     3 fragment   0.983333 0.983333  0.983333
+     DenseNet169     3   pellet   1.000000 1.000000  1.000000
+     DenseNet169     4  algae I   0.967742 1.000000  0.983607
+     DenseNet169     4 filament   1.000000 0.966667  0.983051
+     DenseNet169     4 fragment   0.983333 0.983333  0.983333
+     DenseNet169     4   pellet   1.000000 1.000000  1.000000
+     DenseNet169     5  algae I   1.000000 1.000000  1.000000
+     DenseNet169     5 filament   0.966667 0.966667  0.966667
+     DenseNet169     5 fragment   0.935484 0.966667  0.950820
+     DenseNet169     5   pellet   1.000000 0.958333  0.978723
+        Xception     1  algae I   0.950820 0.966667  0.958678
+        Xception     1 filament   0.967213 0.983333  0.975207
+        Xception     1 fragment   0.964286 0.900000  0.931034
+        Xception     1   pellet   0.940000 0.979167  0.959184
+        Xception     2  algae I   0.983333 0.983333  0.983333
+        Xception     2 filament   0.934426 0.950000  0.942149
+        Xception     2 fragment   0.934426 0.950000  0.942149
+        Xception     2   pellet   1.000000 0.958333  0.978723
+        Xception     3  algae I   0.967742 1.000000  0.983607
+        Xception     3 filament   0.966667 0.966667  0.966667
+        Xception     3 fragment   0.934426 0.950000  0.942149
+        Xception     3   pellet   1.000000 0.937500  0.967742
+        Xception     4  algae I   0.948276 0.916667  0.932203
+        Xception     4 filament   0.950000 0.950000  0.950000
+        Xception     4 fragment   0.934426 0.950000  0.942149
+        Xception     4   pellet   0.979592 1.000000  0.989691
+        Xception     5  algae I   0.983051 0.966667  0.974790
+        Xception     5 filament   0.950000 0.950000  0.950000
+        Xception     5 fragment   0.873016 0.916667  0.894309
+        Xception     5   pellet   0.956522 0.916667  0.936170
+EfficientNetV2B3     1  algae I   1.000000 0.983333  0.991597
+EfficientNetV2B3     1 filament   0.983607 1.000000  0.991736
+EfficientNetV2B3     1 fragment   0.966667 0.966667  0.966667
+EfficientNetV2B3     1   pellet   0.958333 0.958333  0.958333
+EfficientNetV2B3     2  algae I   1.000000 1.000000  1.000000
+EfficientNetV2B3     2 filament   0.983333 0.983333  0.983333
+EfficientNetV2B3     2 fragment   0.936508 0.983333  0.959350
+EfficientNetV2B3     2   pellet   1.000000 0.937500  0.967742
+EfficientNetV2B3     3  algae I   1.000000 1.000000  1.000000
+EfficientNetV2B3     3 filament   0.967213 0.983333  0.975207
+EfficientNetV2B3     3 fragment   0.983051 0.966667  0.974790
+EfficientNetV2B3     3   pellet   1.000000 1.000000  1.000000
+EfficientNetV2B3     4  algae I   1.000000 1.000000  1.000000
+EfficientNetV2B3     4 filament   1.000000 0.983333  0.991597
+EfficientNetV2B3     4 fragment   0.983607 1.000000  0.991736
+EfficientNetV2B3     4   pellet   1.000000 1.000000  1.000000
+EfficientNetV2B3     5  algae I   0.952381 1.000000  0.975610
+EfficientNetV2B3     5 filament   0.983051 0.966667  0.974790
+EfficientNetV2B3     5 fragment   0.965517 0.933333  0.949153
+EfficientNetV2B3     5   pellet   0.979167 0.979167  0.979167

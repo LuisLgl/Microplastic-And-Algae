@@ -1,0 +1,179 @@
+=================================================================================
+            RELATÓRIO DE TREINAMENTO ULTRA DETALHADO - MICROPLÁSTICOS            
+=================================================================================
+Data de Execução: 2026-06-20 16:14:56
+Dispositivo de Treinamento: cuda
+GPU utilizada: NVIDIA GeForce RTX 3050 Laptop GPU
+Versão do PyTorch: 2.5.1+cu121
+Versão do Torchvision: 0.20.1+cu121
+Versão do timm: 1.0.11
+
+---------------------------------------------------------------------------------
+DISTRIBUIÇÃO E METADADOS DO DATASET
+---------------------------------------------------------------------------------
+Caminho do Dataset: C:\Users\luisl\OneDrive\Documentos\GitHub\MicroPlasticos\Microplastics and algae
+Total de Imagens: 1140
+Imagens por Classe:
+  - algae I: 300 imagens
+  - filament: 300 imagens
+  - fragment: 300 imagens
+  - pellet: 240 imagens
+
+Número de Classes: 4 (['algae I', 'filament', 'fragment', 'pellet'])
+Esquema de Validação: 5-Fold Stratified Cross Validation
+Tamanho Médio de Validação por Fold: ~228 imagens
+
+---------------------------------------------------------------------------------
+HIPERPARÂMETROS E CONFIGURAÇÕES GERAIS
+---------------------------------------------------------------------------------
+Tamanho de Entrada da Imagem: (224, 224)
+Batch Size (Tamanho do Lote): 32
+Max Epochs (Épocas Máximas por Fold): 30
+Otimizador: Adam (betas=(0.9, 0.999), weight_decay=0)
+  - Taxa de Aprendizado do Backbone (Fine-Tuning): 0.0001
+  - Taxa de Aprendizado do Classificador: 0.001
+Função de Perda: CrossEntropyLoss()
+Critério de Parada Antecipada (Early Stopping): Ativo (Monitoramento: Val Loss, Paciência = 5)
+Automatic Mixed Precision (AMP): Ativado (torch.amp.autocast/GradScaler)
+
+AUMENTO DE DADOS (DATA AUGMENTATION) & NORMALIZAÇÃO:
+  - Rotação Aleatória (Random Rotation): 20° (Máximo)
+  - Espelhamento Horizontal Aleatório (Random Horizontal Flip): Ativo (p=0.5)
+  - Normalização da Imagem (ImageNet):
+      - Média (Mean): [0.485, 0.456, 0.406]
+      - Desvio Padrão (Std): [0.229, 0.224, 0.225]
+
+=================================================================================
+MODELO: DenseNet169
+=================================================================================
+
+
+TABELA DE COMPARAÇÃO DOS FOLDS:
+Fold   | Épocas | Train Loss | Train Acc | Val Loss | Val Acc | Fold F1  | Tempo (s)
+------------------------------------------------------------------------------
+Fold 1  | 17     | 0.0060     | 0.9978    | 0.0778   | 0.9693  | 0.9825   | 221.85   
+Fold 2  | 9      | 0.0118     | 0.9978    | 0.0680   | 0.9868  | 0.9825   | 108.05   
+Fold 3  | 19     | 0.0015     | 1.0000    | 0.0476   | 0.9956  | 0.9912   | 229.21   
+Fold 4  | 19     | 0.0095     | 0.9978    | 0.0245   | 0.9825  | 0.9868   | 232.84   
+Fold 5  | 8      | 0.0175     | 0.9945    | 0.0717   | 0.9737  | 0.9738   | 101.05   
+------------------------------------------------------------------------------
+
+DESEMPENHO GERAL COMPILADO (MÉDIA ± DESVIO PADRÃO DOS FOLDS):
+  Acurácia Média:  0.9833 ± 0.0058
+  Precisão Média:  0.9835 ± 0.0057
+  Recall Médio:     0.9833 ± 0.0058
+  F1-Score Médio:  0.9834 ± 0.0058
+  Kappa Médio:     0.9777 ± 0.0078
+  Tempo Total:     893.00 segundos
+
+MÉTRICAS FINAIS POR CLASSE (MÉDIA ± DESVIO PADRÃO DOS FOLDS):
+  Classe          | Precision         | Recall            | F1-Score         
+  ---------------------------------------------------------------------------
+  algae I         | 0.9902 ± 0.0130 | 0.9967 ± 0.0067 | 0.9934 ± 0.0081
+  filament        | 0.9900 ± 0.0133 | 0.9833 ± 0.0149 | 0.9866 ± 0.0125
+  fragment        | 0.9671 ± 0.0175 | 0.9733 ± 0.0082 | 0.9702 ± 0.0122
+  pellet          | 0.9875 ± 0.0167 | 0.9792 ± 0.0186 | 0.9832 ± 0.0156
+
+=================================================================================
+MODELO: EfficientNetV2B3
+=================================================================================
+
+
+TABELA DE COMPARAÇÃO DOS FOLDS:
+Fold   | Épocas | Train Loss | Train Acc | Val Loss | Val Acc | Fold F1  | Tempo (s)
+------------------------------------------------------------------------------
+Fold 1  | 12     | 0.0246     | 0.9912    | 0.0718   | 0.9781  | 0.9781   | 156.10   
+Fold 2  | 16     | 0.0061     | 0.9978    | 0.1408   | 0.9693  | 0.9781   | 201.44   
+Fold 3  | 8      | 0.0255     | 0.9901    | 0.0632   | 0.9825  | 0.9868   | 99.19    
+Fold 4  | 15     | 0.0015     | 1.0000    | 0.0459   | 0.9868  | 0.9956   | 194.60   
+Fold 5  | 7      | 0.0083     | 0.9967    | 0.0937   | 0.9693  | 0.9692   | 91.37    
+------------------------------------------------------------------------------
+
+DESEMPENHO GERAL COMPILADO (MÉDIA ± DESVIO PADRÃO DOS FOLDS):
+  Acurácia Média:  0.9816 ± 0.0089
+  Precisão Média:  0.9818 ± 0.0088
+  Recall Médio:     0.9816 ± 0.0089
+  F1-Score Médio:  0.9816 ± 0.0090
+  Kappa Médio:     0.9754 ± 0.0120
+  Tempo Total:     742.70 segundos
+
+MÉTRICAS FINAIS POR CLASSE (MÉDIA ± DESVIO PADRÃO DOS FOLDS):
+  Classe          | Precision         | Recall            | F1-Score         
+  ---------------------------------------------------------------------------
+  algae I         | 0.9905 ± 0.0190 | 0.9967 ± 0.0067 | 0.9934 ± 0.0095
+  filament        | 0.9834 ± 0.0104 | 0.9833 ± 0.0105 | 0.9833 ± 0.0075
+  fragment        | 0.9671 ± 0.0171 | 0.9700 ± 0.0221 | 0.9683 ± 0.0144
+  pellet          | 0.9875 ± 0.0167 | 0.9750 ± 0.0243 | 0.9810 ± 0.0168
+
+=================================================================================
+MODELO: DenseNet121
+=================================================================================
+
+
+TABELA DE COMPARAÇÃO DOS FOLDS:
+Fold   | Épocas | Train Loss | Train Acc | Val Loss | Val Acc | Fold F1  | Tempo (s)
+------------------------------------------------------------------------------
+Fold 1  | 17     | 0.0254     | 0.9923    | 0.0841   | 0.9737  | 0.9780   | 191.53   
+Fold 2  | 21     | 0.0100     | 0.9989    | 0.0776   | 0.9737  | 0.9825   | 238.17   
+Fold 3  | 17     | 0.0185     | 0.9978    | 0.0512   | 0.9825  | 0.9868   | 203.82   
+Fold 4  | 22     | 0.0236     | 0.9923    | 0.0549   | 0.9868  | 0.9956   | 264.66   
+Fold 5  | 16     | 0.0111     | 0.9989    | 0.1073   | 0.9561  | 0.9601   | 192.60   
+------------------------------------------------------------------------------
+
+DESEMPENHO GERAL COMPILADO (MÉDIA ± DESVIO PADRÃO DOS FOLDS):
+  Acurácia Média:  0.9807 ± 0.0116
+  Precisão Média:  0.9810 ± 0.0115
+  Recall Médio:     0.9807 ± 0.0116
+  F1-Score Médio:  0.9806 ± 0.0118
+  Kappa Médio:     0.9742 ± 0.0156
+  Tempo Total:     1090.78 segundos
+
+MÉTRICAS FINAIS POR CLASSE (MÉDIA ± DESVIO PADRÃO DOS FOLDS):
+  Classe          | Precision         | Recall            | F1-Score         
+  ---------------------------------------------------------------------------
+  algae I         | 0.9871 ± 0.0186 | 0.9900 ± 0.0133 | 0.9884 ± 0.0112
+  filament        | 0.9710 ± 0.0210 | 0.9900 ± 0.0082 | 0.9803 ± 0.0121
+  fragment        | 0.9797 ± 0.0194 | 0.9567 ± 0.0403 | 0.9676 ± 0.0255
+  pellet          | 0.9876 ± 0.0101 | 0.9875 ± 0.0167 | 0.9875 ± 0.0103
+
+=================================================================================
+MODELO: Xception
+=================================================================================
+
+
+TABELA DE COMPARAÇÃO DOS FOLDS:
+Fold   | Épocas | Train Loss | Train Acc | Val Loss | Val Acc | Fold F1  | Tempo (s)
+------------------------------------------------------------------------------
+Fold 1  | 28     | 0.0558     | 0.9879    | 0.2638   | 0.9167  | 0.9559   | 351.52   
+Fold 2  | 30     | 0.0536     | 0.9879    | 0.2303   | 0.9254  | 0.9607   | 356.49   
+Fold 3  | 19     | 0.1051     | 0.9737    | 0.2171   | 0.9474  | 0.9649   | 215.42   
+Fold 4  | 21     | 0.0760     | 0.9846    | 0.2027   | 0.9342  | 0.9516   | 239.50   
+Fold 5  | 18     | 0.0945     | 0.9814    | 0.2184   | 0.9298  | 0.9390   | 203.01   
+------------------------------------------------------------------------------
+
+DESEMPENHO GERAL COMPILADO (MÉDIA ± DESVIO PADRÃO DOS FOLDS):
+  Acurácia Média:  0.9544 ± 0.0090
+  Precisão Média:  0.9549 ± 0.0088
+  Recall Médio:     0.9544 ± 0.0090
+  F1-Score Médio:  0.9544 ± 0.0089
+  Kappa Médio:     0.9390 ± 0.0121
+  Tempo Total:     1365.94 segundos
+
+MÉTRICAS FINAIS POR CLASSE (MÉDIA ± DESVIO PADRÃO DOS FOLDS):
+  Classe          | Precision         | Recall            | F1-Score         
+  ---------------------------------------------------------------------------
+  algae I         | 0.9666 ± 0.0151 | 0.9667 ± 0.0279 | 0.9665 ± 0.0194
+  filament        | 0.9537 ± 0.0122 | 0.9600 ± 0.0133 | 0.9568 ± 0.0122
+  fragment        | 0.9281 ± 0.0299 | 0.9333 ± 0.0211 | 0.9304 ± 0.0185
+  pellet          | 0.9752 ± 0.0238 | 0.9583 ± 0.0295 | 0.9663 ± 0.0182
+
+===============================================================================================================================
+                               TABELA COMPARATIVA DE DESEMPENHO DOS MODELOS (MÉDIA ± STD)                                      
+===============================================================================================================================
+Modelo           | Acurácia          | Precisão          | Recall            | F1-Score          | Cohen Kappa       | Tempo Médio (s)  
+-------------------------------------------------------------------------------------------------------------------------------
+DenseNet169      | 0.9833 ± 0.0058 | 0.9835 ± 0.0057 | 0.9833 ± 0.0058 | 0.9834 ± 0.0058 | 0.9777 ± 0.0078 | 178.60 ± 60.61
+EfficientNetV2B3 | 0.9816 ± 0.0089 | 0.9818 ± 0.0088 | 0.9816 ± 0.0089 | 0.9816 ± 0.0090 | 0.9754 ± 0.0120 | 148.54 ± 46.22
+DenseNet121      | 0.9807 ± 0.0116 | 0.9810 ± 0.0115 | 0.9807 ± 0.0116 | 0.9806 ± 0.0118 | 0.9742 ± 0.0156 | 218.16 ± 28.74
+Xception         | 0.9544 ± 0.0090 | 0.9549 ± 0.0088 | 0.9544 ± 0.0090 | 0.9544 ± 0.0089 | 0.9390 ± 0.0121 | 273.19 ± 67.04
+-------------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,37 @@
+=================================================================================
+            RELATÓRIO INDIVIDUAL DE TREINAMENTO - EfficientNetV2B3            
+=================================================================================
+Modelo: EfficientNetV2B3
+Dispositivo de Treinamento: cuda
+GPU utilizada: NVIDIA GeForce RTX 3050 Laptop GPU
+
+DETALHES DOS PARÂMETROS DA ARQUITETURA:
+  Parâmetros Totais:    12,827,554
+  Parâmetros Treináveis: 9,850,084
+  Parâmetros Congelados:  2,977,470
+
+TABELA DE COMPARAÇÃO DOS FOLDS:
+Fold   | Épocas | Train Loss | Train Acc | Val Loss | Val Acc | Fold F1  | Tempo (s)
+------------------------------------------------------------------------------
+Fold 1  | 12     | 0.0246     | 0.9912    | 0.0718   | 0.9781  | 0.9781   | 156.10   
+Fold 2  | 16     | 0.0061     | 0.9978    | 0.1408   | 0.9693  | 0.9781   | 201.44   
+Fold 3  | 8      | 0.0255     | 0.9901    | 0.0632   | 0.9825  | 0.9868   | 99.19    
+Fold 4  | 15     | 0.0015     | 1.0000    | 0.0459   | 0.9868  | 0.9956   | 194.60   
+Fold 5  | 7      | 0.0083     | 0.9967    | 0.0937   | 0.9693  | 0.9692   | 91.37    
+------------------------------------------------------------------------------
+
+DESEMPENHO GERAL COMPILADO (MÉDIA ± DESVIO PADRÃO DOS FOLDS):
+  Acurácia Média:  0.9816 ± 0.0089
+  Precisão Média:  0.9818 ± 0.0088
+  Recall Médio:     0.9816 ± 0.0089
+  F1-Score Médio:  0.9816 ± 0.0090
+  Kappa Médio:     0.9754 ± 0.0120
+  Tempo Total:     742.70 segundos
+
+MÉTRICAS FINAIS POR CLASSE (MÉDIA ± DESVIO PADRÃO DOS FOLDS):
+  Classe          | Precision         | Recall            | F1-Score         
+  ---------------------------------------------------------------------------
+  algae I         | 0.9905 ± 0.0190 | 0.9967 ± 0.0067 | 0.9934 ± 0.0095
+  filament        | 0.9834 ± 0.0104 | 0.9833 ± 0.0105 | 0.9833 ± 0.0075
+  fragment        | 0.9671 ± 0.0171 | 0.9700 ± 0.0221 | 0.9683 ± 0.0144
+  pellet          | 0.9875 ± 0.0167 | 0.9750 ± 0.0243 | 0.9810 ± 0.0168

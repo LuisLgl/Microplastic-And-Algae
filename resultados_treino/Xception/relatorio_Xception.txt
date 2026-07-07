@@ -1,0 +1,37 @@
+=================================================================================
+            RELATÓRIO INDIVIDUAL DE TREINAMENTO - Xception            
+=================================================================================
+Modelo: Xception
+Dispositivo de Treinamento: cuda
+GPU utilizada: NVIDIA GeForce RTX 3050 Laptop GPU
+
+DETALHES DOS PARÂMETROS DA ARQUITETURA:
+  Parâmetros Totais:    20,815,148
+  Parâmetros Treináveis: 3,171,844
+  Parâmetros Congelados:  17,643,304
+
+TABELA DE COMPARAÇÃO DOS FOLDS:
+Fold   | Épocas | Train Loss | Train Acc | Val Loss | Val Acc | Fold F1  | Tempo (s)
+------------------------------------------------------------------------------
+Fold 1  | 28     | 0.0558     | 0.9879    | 0.2638   | 0.9167  | 0.9559   | 351.52   
+Fold 2  | 30     | 0.0536     | 0.9879    | 0.2303   | 0.9254  | 0.9607   | 356.49   
+Fold 3  | 19     | 0.1051     | 0.9737    | 0.2171   | 0.9474  | 0.9649   | 215.42   
+Fold 4  | 21     | 0.0760     | 0.9846    | 0.2027   | 0.9342  | 0.9516   | 239.50   
+Fold 5  | 18     | 0.0945     | 0.9814    | 0.2184   | 0.9298  | 0.9390   | 203.01   
+------------------------------------------------------------------------------
+
+DESEMPENHO GERAL COMPILADO (MÉDIA ± DESVIO PADRÃO DOS FOLDS):
+  Acurácia Média:  0.9544 ± 0.0090
+  Precisão Média:  0.9549 ± 0.0088
+  Recall Médio:     0.9544 ± 0.0090
+  F1-Score Médio:  0.9544 ± 0.0089
+  Kappa Médio:     0.9390 ± 0.0121
+  Tempo Total:     1365.94 segundos
+
+MÉTRICAS FINAIS POR CLASSE (MÉDIA ± DESVIO PADRÃO DOS FOLDS):
+  Classe          | Precision         | Recall            | F1-Score         
+  ---------------------------------------------------------------------------
+  algae I         | 0.9666 ± 0.0151 | 0.9667 ± 0.0279 | 0.9665 ± 0.0194
+  filament        | 0.9537 ± 0.0122 | 0.9600 ± 0.0133 | 0.9568 ± 0.0122
+  fragment        | 0.9281 ± 0.0299 | 0.9333 ± 0.0211 | 0.9304 ± 0.0185
+  pellet          | 0.9752 ± 0.0238 | 0.9583 ± 0.0295 | 0.9663 ± 0.0182

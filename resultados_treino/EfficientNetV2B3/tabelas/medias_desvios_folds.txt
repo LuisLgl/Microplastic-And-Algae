@@ -1,0 +1,2 @@
+ Accuracy_Mean  Accuracy_Std  Precision_Mean  Precision_Std  Recall_Mean  Recall_Std  F1_Mean   F1_Std  Kappa_Mean  Kappa_Std  Tempo_Medio  Tempo_Std
+      0.981579      0.008946        0.981839       0.008841     0.981579    0.008946 0.981566 0.008974    0.975365   0.011963   148.539395  46.220077

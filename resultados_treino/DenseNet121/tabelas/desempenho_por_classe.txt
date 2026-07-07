@@ -1,0 +1,5 @@
+  Classe  Precision_Mean  Precision_Std  Recall_Mean  Recall_Std  F1-Score_Mean  F1-Score_Std
+ algae I        0.987086       0.018553     0.990000    0.013333       0.988399      0.011209
+filament        0.971014       0.021046     0.990000    0.008165       0.980299      0.012118
+fragment        0.979660       0.019403     0.956667    0.040277       0.967620      0.025497
+  pellet        0.987581       0.010145     0.987500    0.016667       0.987455      0.010332

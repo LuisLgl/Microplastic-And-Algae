@@ -1,0 +1,14 @@
+=================================================================================
+            INFORMAÇÕES DO MELHOR MODELO E FOLD ENCONTRADOS NO TREINO            
+=================================================================================
+Modelo:                  DenseNet121
+Fold Destaque:           4
+Acurácia de Validação:   0.9956
+Precisão de Validação:   0.9957
+Recall de Validação:      0.9956
+F1-Score de Validação:   0.9956
+Cohen's Kappa:           0.9941
+Tempo de Treino do Fold: 264.66 segundos
+Épocas Treinadas:        22
+
+Esse é o checkpoint com os melhores pesos recomendados para uso em inferência e predições.

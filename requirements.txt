@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas
+matplotlib
+scikit-learn
+torch
+torchvision
+timm
+pillow
+
+
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
